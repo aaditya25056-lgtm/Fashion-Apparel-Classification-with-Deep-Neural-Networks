@@ -6,7 +6,7 @@ visualization and per-sample confidence analysis.
 
 ## Overview
 
-- **Dataset:** [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist)
+- **Dataset:** Fashion-MNIST
   — 60,000 training images / 10,000 test images, 28×28 grayscale
 - **Classes (10):** T-shirt/top, Trouser, Pullover, Dress, Coat, Sandal,
   Shirt, Sneaker, Bag, Ankle boot
@@ -77,6 +77,4 @@ individual test images.
 - Fixed 10 epochs, no early stopping or validation split during training
 - No confusion matrix / per-class precision-recall breakdown
 
-## Tech stack
 
-Python, TensorFlow, Keras, NumPy, Matplotlib
